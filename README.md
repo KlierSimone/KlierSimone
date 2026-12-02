@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hey, I'm Aleksandr
 
-<!--
-**KlierSimone/KlierSimone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer · Solana & EVM · Python & Rust
 
-Here are some ideas to get you started:
+I build blockchain analytics tools, automated trading systems, and backend services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work focuses on turning on-chain data into actionable insights — from wallet behavior and token flows to liquidity analysis and trading execution.
+
+## What I work on
+
+- Wallet analytics across Solana and EVM networks: holdings, swaps, transaction history, and trading behavior.
+- Automated trading systems, including market-making, DCA, and cross-DEX arbitrage.
+- Real-time blockchain data pipelines using JSON-RPC and gRPC.
+- Backend APIs, background workers, and analytics dashboards.
+
+## Projects & experience
+
+### Wallet analytics
+Building tools to analyze wallet activity, track token movements, and estimate buying and selling pressure across Solana and EVM networks.
+
+### Solana trading infrastructure
+Developing multi-hop arbitrage tooling with Rust, real-time pool updates, route discovery, and transaction execution.
+
+### On-chain development
+Experience building and deploying Solana programs with Anchor and Pinocchio.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Rust, TypeScript |
+| Backend | FastAPI, Redis, background workers |
+| Blockchain | Solana, EVM, JSON-RPC, Yellowstone gRPC |
+| On-chain | Anchor, Pinocchio |
+| Data & infrastructure | PostgreSQL, Docker |
+| Frontend | Next.js |
+
+## Engineering interests
+
+Real-time data processing, low-latency systems, DeFi infrastructure, and reliable automation.
+
+## Get in touch
+
+- Telegram: [@kopylov_cryptolove](https://t.me/kopylov_cryptolove)
+- X: [@superOGSnake](https://x.com/superOGSnake)
